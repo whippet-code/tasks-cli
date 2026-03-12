@@ -1,0 +1,15 @@
+# Personal task data — never commit these
+tasks.md
+archive.md
+week_overview.md
+week_state.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
