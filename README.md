@@ -1,6 +1,6 @@
 # tasks-cli
 
-A plain-text personal task system. You manually edit `tasks.md`; all other files are generated and managed by the CLI.
+A plain-text personal task system. Either work from the command line or manually edit tasks.md; all other files are generated and managed by the CLI and scripts.
 
 Zero dependencies — pure Python 3 stdlib.
 
@@ -49,6 +49,8 @@ python3 ~/tasks-cli/bin/tasks.py
 - `com.devlog.tasksync.plist` — optional launchd template (macOS).
 
 ## Core usage
+
+- Just run "tasks" for a run down of usage flags and options. 
 
 ### Add tasks
 
